@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manual Interativo de Inteligência Artificial</title>
+    <!-- Carrega o Tailwind CSS via CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Configuração do Tailwind para usar as cores fornecidas -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'cor-principal': '#441615', // Cor escura (Bordo/Marrom Profundo)
+                        'cor-fundo': '#ded2b7',     // Cor clara (Bege Quente)
+                        'cor-destaque': '#6b2d2d',  // Um tom um pouco mais claro para acentos
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                },
+            }
+        }
+    </script>
+    <style>
+        /* Estilo base para a transição suave de abas */
+        .tab-content {
+            transition: opacity 0.3s ease-in-out, transform 0.3s ease-in-out;
+        }
+
+        /* Estilo para garantir que o fundo do corpo use a cor clara */
+        body {
+            background-color: #ded2b7; /* Cor-fundo */
+            font-family: 'Inter', sans-serif;
+        }
+    </style>
+</head>
+<body class="min-h-screen p-4 sm:p-8">
+
+    <!-- Container Principal Centrado -->
+    <div class="max-w-4xl mx-auto bg-white shadow-2xl rounded-xl overflow-hidden border-4 border-cor-principal">
+
+        <!-- Cabeçalho -->
+        <header class="bg-cor-principal p-6 sm:p-8">
+            <h1 class="text-3xl sm:text-4xl font-extrabold text-cor-fundo text-center">
+                Manual de IA: Dicas Rápidas
+            </h1>
+            <p class="text-cor-fundo/90 text-center mt-2 text-sm sm:text-base italic">
+                Sua experiência otimizada com a Inteligência Artificial
+            </p>
+        </header>
+
+        <!-- Controles de Abas (Navegação) -->
+        <nav class="flex justify-around p-4 sm:p-6 bg-cor-destaque/10">
+            <button id="tab-robos" onclick="changeTab('robos')"
+                class="tab-button w-full py-2 px-1 text-sm sm:text-base font-semibold rounded-lg transition duration-200 focus:outline-none focus:ring-4 focus:ring-cor-principal/50"
+                data-target="content-robos">
+                Robôs Spencer
+            </button>
+            <button id="tab-dicas" onclick="changeTab('dicas')"
+                class="tab-button w-full py-2 px-1 text-sm sm:text-base font-semibold rounded-lg transition duration-200 focus:outline-none focus:ring-4 focus:ring-cor-principal/50 ml-2">
+                Dicas de Uso
+            </button>
+            <button id="tab-avisos" onclick="changeTab('avisos')"
+                class="tab-button w-full py-2 px-1 text-sm sm:text-base font-semibold rounded-lg transition duration-200 focus:outline-none focus:ring-4 focus:ring-cor-principal/50 ml-2">
+                Revisão e Qualidade
+            </button>
+        </nav>
+
+        <!-- Conteúdo das Abas -->
+        <main class="p-4 sm:p-6 md:p-8">
+
+            <!-- Conteúdo: Robôs Spencer -->
+            <section id="content-robos" class="tab-content hidden">
+                <!-- Título removido conforme solicitado -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+
+                    <!-- Robô: Perguntador -->
+                    <div class="bg-cor-fundo/70 p-4 rounded-xl shadow-md border border-cor-principal/20 hover:shadow-lg transition">
+                        <h3 class="font-bold text-lg text-cor-principal">Perguntador</h3>
+                        <p class="text-gray-700 mt-1 text-sm">Gera perguntas estratégicas para audiências.</p>
+                        <a href="https://chatgpt.com/g/g-68e83bbcd9a88191b45558c7499285b5-perguntas-para-audiencia" target="_blank" class="text-cor-destaque hover:text-cor-principal text-sm block mt-2 font-medium break-all">Acessar link</a>
+                    </div>
+
+                    <!-- Robô: Revisor Spencer -->
+                    <div class="bg-cor-fundo/70 p-4 rounded-xl shadow-md border border-cor-principal/20 hover:shadow-lg transition">
+                        <h3 class="font-bold text-lg text-cor-principal">Revisor Spencer</h3>
+                        <p class="text-gray-700 mt-1 text-sm">Otimiza a técnica e clareza de peças jurídicas.</p>
+                        <a href="https://chatgpt.com/g/g-68e83b12dad08191822cd9c281d42f9f-revisor-spencer" target="_blank" class="text-cor-destaque hover:text-cor-principal text-sm block mt-2 font-medium break-all">Acessar link</a>
+                    </div>
+
+                    <!-- Robô: Sintetizador - Spencer -->
+                    <div class="bg-cor-fundo/70 p-4 rounded-xl shadow-md border border-cor-principal/20 hover:shadow-lg transition">
+                        <h3 class="font-bold text-lg text-cor-principal">Sintetizador - Spencer</h3>
+                        <p class="text-gray-700 mt-1 text-sm">Resume e condensa grandes volumes de texto.</p>
+                        <a href="https://chatgpt.com/g/g-68e8383982f88191888ac4b584a59a68-sintetizador-spencer" target="_blank" class="text-cor-destaque hover:text-cor-principal text-sm block mt-2 font-medium break-all">Acessar link</a>
+                    </div>
+
+                    <!-- Robô: Tradutor do Jurídquês -->
+                    <div class="bg-cor-fundo/70 p-4 rounded-xl shadow-md border border-cor-principal/20 hover:shadow-lg transition">
+                        <h3 class="font-bold text-lg text-cor-principal">Tradutor do Jurídquês</h3>
+                        <p class="text-gray-700 mt-1 text-sm">Traduz documentos complexos para linguagem clara.</p>
+                        <a href="https://chatgpt.com/g/g-68e835b2c95c8191bfbf8b4898cd25db-tradutor-de-linguagem-juridica" target="_blank" class="text-cor-destaque hover:text-cor-principal text-sm block mt-2 font-medium break-all">Acessar link</a>
+                    </div>
+
+                    <!-- Robô: Estrategista Spencer -->
+                    <div class="bg-cor-fundo/70 p-4 rounded-xl shadow-md border border-cor-principal/20 hover:shadow-lg transition md:col-span-2">
+                        <h3 class="font-bold text-lg text-cor-principal">Estrategista Spencer</h3>
+                        <p class="text-gray-700 mt-1 text-sm">Auxilia na formulação de teses e argumentos jurídicos estratégicos.</p>
+                        <a href="https://chatgpt.com/g/g-68e836be161c8191a36ddc8902d867ca-estrategista-spencer" target="_blank" class="text-cor-destaque hover:text-cor-principal text-sm block mt-2 font-medium break-all">Acessar link</a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Conteúdo: Dicas de Uso -->
+            <section id="content-dicas" class="tab-content hidden">
+                <h2 class="text-2xl font-bold mb-4 text-cor-principal">As 9 Regras de Ouro do Prompt</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+
+                    <!-- Dica 1: Objetivo Único -->
+                    <div class="bg-cor-fundo/70 p-4 rounded-xl shadow-md border border-cor-principal/20 hover:shadow-lg transition">
+                        <h3 class="font-bold text-lg text-cor-principal">1. Objetivo Único (1 Frase)</h3>
+                        <p class="text-gray-700 mt-1 text-sm">Foque em <span class="font-bold">uma</span> única tarefa por vez. Dê uma ordem clara. <span class="font-mono text-xs block mt-1">Ex.: "Quero um rascunho de contestação objetiva."</span></p>
+                    </div>
+
+                    <!-- Dica 2: Contexto Suficiente -->
+                    <div class="bg-cor-fundo/70 p-4 rounded-xl shadow-md border border-cor-principal/20 hover:shadow-lg transition">
+                        <h3 class="font-bold text-lg text-cor-principal">2. Contexto Suficiente (3–5 Linhas)</h3>
+                        <p class="text-gray-700 mt-1 text-sm">Explique a situação, o tipo de ação, quem é quem e o que já existe. Garanta que a IA entenda a base. <span class="font-mono text-xs block mt-1">Ex.: "Ação de consumo por produto não entregue. Autora alega compra via marketplace e pede devolução + dano moral. Ré é a plataforma, atuou como intermediadora de pagamento. Pedido de R$ 350,00 + R$ 5.000,00."</span></p>
+                    </div>
+
+                    <!-- Dica 3: Resultado Esperado -->
+                    <div class="bg-cor-fundo/70 p-4 rounded-xl shadow-md border border-cor-principal/20 hover:shadow-lg transition">
+                        <h3 class="font-bold text-lg text-cor-principal">3. Resultado Esperado (Formato + Seção)</h3>
+                        <p class="text-gray-700 mt-1 text-sm">Defina a forma de entrega que você precisa. <span class="font-mono text-xs block mt-1">Ex.: "Entregue em seções: fatos, mérito (tópicos), pedidos."</span></p>
+                    </div>
+
+                    <!-- Dica 4: Limites e Fontes -->
+                    <div class="bg-cor-fundo/70 p-4 rounded-xl shadow-md border border-cor-principal/20 hover:shadow-lg transition">
+                        <h3 class="font-bold text-lg text-cor-principal">4. Especifique Limites e Fontes</h3>
+                        <p class="text-gray-700 mt-1 text-sm">Evite "alucinações". Peça temas de pesquisa, não citações falsas. <span class="font-mono text-xs block mt-1">Ex.: "Não invente jurisprudência. Sugira palavras-chave."</span></p>
+                    </div>
+
+                    <!-- Dica 5: Tom e Estilo -->
+                    <div class="bg-cor-fundo/70 p-4 rounded-xl shadow-md border border-cor-principal/20 hover:shadow-lg transition">
+                        <h3 class="font-bold text-lg text-cor-principal">5. Defina Tom e Estilo</h3>
+                        <p class="text-gray-700 mt-1 text-sm">Peça clareza, técnica e concisão para um resultado profissional. <span class="font-mono text-xs block mt-1">Ex.: "Tom técnico, direto, frases curtas, voz ativa."</span></p>
+                    </div>
+
+                    <!-- Dica 6: O que Verificar -->
+                    <div class="bg-cor-fundo/70 p-4 rounded-xl shadow-md border border-cor-principal/20 hover:shadow-lg transition">
+                        <h3 class="font-bold text-lg text-cor-principal">6. Diga o que Verificar Manualmente</h3>
+                        <p class="text-gray-700 mt-1 text-sm">Use marcadores para indicar onde você inserirá dados do processo. <span class="font-mono text-xs block mt-1">Ex.: "Indique com ‘(verificar)’ onde eu preciso inserir dados do processo."</span></p>
+                    </div>
+
+                    <!-- Dica 7: Mecanismos de Qualidade -->
+                    <div class="bg-cor-fundo/70 p-4 rounded-xl shadow-md border border-cor-principal/20 hover:shadow-lg transition">
+                        <h3 class="font-bold text-lg text-cor-principal">7. Peça Mecanismos de Qualidade</h3>
+                        <p class="text-gray-700 mt-1 text-sm">Inclua um checklist final para conformidade e controle. <span class="font-mono text-xs block mt-1">Ex.: "Inclua checklist final (endereçamento, pedidos, prazos)."</span></p>
+                    </div>
+
+                    <!-- Dica 8: Tamanho/Alvo de Tempo -->
+                    <div class="bg-cor-fundo/70 p-4 rounded-xl shadow-md border border-cor-principal/20 hover:shadow-lg transition">
+                        <h3 class="font-bold text-lg text-cor-principal">8. Defina o Tamanho/Alvo de Tempo</h3>
+                        <p class="text-gray-700 mt-1 text-sm">Evite respostas desnecessariamente longas. Seja objetivo. <span class="font-mono text-xs block mt-1">Ex.: "Máximo 800 palavras."</span></p>
+                    </div>
+
+                    <!-- Dica 9: Alternativas ou Versões -->
+                    <div class="bg-cor-fundo/70 p-4 rounded-xl shadow-md border border-cor-principal/20 hover:shadow-lg transition md:col-span-2">
+                        <h3 class="font-bold text-lg text-cor-principal">9. Peça Alternativas ou Versões</h3>
+                        <p class="text-gray-700 mt-1 text-sm">Garante que você tenha opções para comparação e escolha do melhor argumento. <span class="font-mono text-xs block mt-1">Ex.: "Entregue 2 variações de argumento central no mérito."</span></p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Conteúdo: Revisão e Qualidade -->
+            <section id="content-avisos" class="tab-content hidden">
+                <h2 class="text-2xl font-bold mb-4 text-red-700">⚠️ Pontos Cruciais de Revisão</h2>
+                <div class="grid grid-cols-1 gap-6">
+
+                    <!-- Aviso 10: Nunca aceite o primeiro resultado -->
+                    <div class="bg-red-100 p-6 rounded-xl shadow-lg border-2 border-red-500">
+                        <h3 class="font-bold text-xl text-red-700 flex items-center">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.3 16c-.77 1.333.192 3 1.732 3z" />
+                            </svg>
+                            10. APERFEIÇOE SEMPRE
+                        </h3>
+                        <p class="text-red-800 mt-2 text-base">O primeiro resultado é apenas um rascunho. Peça alterações, <span class="font-bold">robustecimento e melhoria técnica</span> na linguagem. Você sempre pode ter um resultado mais adequado ao aprimorar o prompt.</p>
+                    </div>
+
+                    <!-- Aviso 11: Cuidado com invenções -->
+                    <div class="bg-red-100 p-6 rounded-xl shadow-lg border-2 border-red-500">
+                        <h3 class="font-bold text-xl text-red-700 flex items-center">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
+                            </svg>
+                            11. VERIFIQUE CITAÇÕES (ALUCINAÇÕES)
+                        </h3>
+                        <p class="text-red-800 mt-2 text-base">A IA *costuma* criar <span class="font-bold">doutrinas e jurisprudências</span> que não existem. É fundamental que você, como profissional do Direito, ateste a veracidade de <span class="font-bold">TODA</span> informação legal e factual enviada pela IA. Não aceite nada como verdade absoluta sem sua revisão.</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script>
+        // Função para alternar entre as abas do manual
+        function changeTab(tabId) {
+            // 1. Oculta todo o conteúdo
+            document.querySelectorAll('.tab-content').forEach(content => {
+                content.classList.add('hidden');
+                content.classList.remove('opacity-100', 'translate-y-0');
+                content.classList.add('opacity-0', 'translate-y-2');
+            });
+
+            // 2. Reseta o estilo de todos os botões
+            document.querySelectorAll('.tab-button').forEach(button => {
+                button.classList.remove('bg-cor-principal', 'text-cor-fundo', 'shadow-lg');
+                button.classList.add('bg-cor-fundo', 'text-cor-principal', 'hover:bg-cor-principal/10');
+            });
+
+            // 3. Mostra o conteúdo da aba selecionada
+            const selectedContent = document.getElementById(`content-${tabId}`);
+            if (selectedContent) {
+                selectedContent.classList.remove('hidden');
+                // Força a re-renderização para que a transição funcione corretamente
+                setTimeout(() => {
+                    selectedContent.classList.remove('opacity-0', 'translate-y-2');
+                    selectedContent.classList.add('opacity-100', 'translate-y-0');
+                }, 10);
+            }
+
+            // 4. Aplica o estilo ativo ao botão
+            const selectedButton = document.getElementById(`tab-${tabId}`);
+            if (selectedButton) {
+                selectedButton.classList.remove('bg-cor-fundo', 'text-cor-principal', 'hover:bg-cor-principal/10');
+                selectedButton.classList.add('bg-cor-principal', 'text-cor-fundo', 'shadow-lg');
+            }
+        }
+
+        // Inicializa a aba padrão (Robôs Spencer) ao carregar a página
+        window.onload = function() {
+            changeTab('robos');
+        };
+    </script>
+</body>
+</html>
